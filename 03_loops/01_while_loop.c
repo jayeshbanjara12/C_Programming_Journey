@@ -18,6 +18,14 @@ while (num2 > 0){ //condition
     printf("%d\n",num2);
     num2--;//update
 }
-printf("second loop ended");
+printf("second loop ended\n");
+
+// print 5 times "welcome to c"
+
+int p=1;
+while(p<=5){
+    printf("welcome to c\n");
+    p++;
+}
 return 0;
 }
