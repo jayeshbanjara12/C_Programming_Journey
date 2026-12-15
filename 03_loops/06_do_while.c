@@ -16,7 +16,7 @@ int main(){
 
     }while(num !=10); 
 
-    printf("you have guessed correct number");
+    printf("you have guessed correct number\n");
 
     return 0;
-}
+} 
